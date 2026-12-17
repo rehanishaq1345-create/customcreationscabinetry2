@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Creations Cabinetry | Pitman, NJ — Custom Kitchens &amp; Remodeling</title>
+  <meta name="description" content="Custom Creations Cabinetry in Pitman, NJ. Richard brings 37 years of craftsmanship in custom kitchen cabinetry, painting, plumbing, electrical services, and tile backsplashes." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#FFFFFF',
+              900: '#F2ECE4',
+              850: '#FFFFFF',
+              800: '#EAE2D7',
+              700: '#E2D8CC'
+            },
+            gold: {
+              300: '#C88A4B',
+              400: '#A86B32',
+              500: '#8F5724',
+              600: '#6E4118'
+            },
+            skybrand: {
+              300: '#5C544D',
+              400: '#3D3732',
+              500: '#2B2724',
+              600: '#1E1B19'
+            },
+            stonebrand: {
+              50: '#FAF7F3',
+              100: '#F2ECE4',
+              200: '#E2D8CC',
+              300: '#CEC0B0',
+              600: '#5C544D',
+              800: '#2B2724',
+              900: '#1B1917'
+            }
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-canvas: #FAF7F3;
+      --bg-surface: #FFFFFF;
+      --bg-sand: #F2ECE4;
+      --ink-primary: #1C1A18;
+      --ink-secondary: #2B2724;
+      --ink-muted: #3A3531;
+      --brand-charcoal: #23201E;
+      --brand-charcoal-hover: #332E2B;
+      --brand-wood: #9C622B;
+      --brand-wood-light: #C88A4B;
+      --border-soft: #E2D8CC;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    .gold-gradient-text {
+      color: var(--brand-wood);
+    }
+    .sky-gradient-text {
+      color: var(--brand-charcoal);
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #2B2724 0%, #1C1A18 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(156, 98, 43, 0.45);
+      box-shadow: 0 12px 28px -10px rgba(28, 26, 24, 0.45);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gold-btn:hover {
+      background: linear-gradient(135deg, #A86B32 0%, #854E1E 100%);
+      color: #FFFFFF;
+      border-color: #C88A4B;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px -12px rgba(156, 98, 43, 0.5);
+    }
+    .nav-link {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--brand-wood);
+      transition: width 0.25s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active-nav::after {
+      width: 100%;
+    }
+    .nav-link.active-nav {
+      color: var(--brand-charcoal);
+      border-bottom: none;
+    }
+    .page-section {
+      display: none;
+    }
+    .page-section.active-page {
+      display: block;
+      animation: pageReveal 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes pageReveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .photo-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .photo-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 48px -20px rgba(28, 26, 24, 0.16);
+    }
+    .photo-card img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .photo-card:hover img {
+      transform: scale(1.05);
+    }
+    /* Subtle architectural grid texture */
+    .subtle-grid-bg {
+      background-image: radial-gradient(rgba(156, 98, 43, 0.16) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    /* Editorial light-theme overrides for semantic utility mapping */
+    .bg-obsidian-950 { background-color: #FFFFFF !important; }
+    .bg-obsidian-900 { background-color: var(--bg-sand) !important; }
+    .bg-obsidian-850 { background-color: var(--bg-surface) !important; }
+    .bg-obsidian-800 { background-color: #EAE2D7 !important; }
+    .bg-obsidian-950\/90 { background-color: rgba(20, 18, 16, 0.88) !important; }
+    .bg-obsidian-900\/95 { background-color: rgba(255, 255, 255, 0.96) !important; }
+    /* Strong readable charcoal ink on light cards & sections */
+    .text-white { color: var(--ink-primary) !important; }
+    .text-slate-200 { color: #23201E !important; }
+    .text-slate-300 { color: #2B2724 !important; }
+    .text-slate-400 { color: #3D3732 !important; }
+    /* Crisp light ink ONLY inside genuinely dark surfaces (hero video & lightbox) */
+    .hero-video-section .text-white,
+    #lightbox-modal .text-white,
+    .gold-btn,
+    .hero-on-dark { color: #FFFFFF !important; }
+    .hero-video-section .text-slate-200,
+    .hero-video-section .text-slate-300,
+    #lightbox-modal .text-slate-300 { color: #E2D8CC !important; }
+    .bg-obsidian-950 blockquote,
+    .bg-obsidian-950\/90 blockquote { color: #F5F0EA !important; }
+    .border-gold-500\/20,
+    .border-gold-500\/25,
+    .border-gold-500\/30,
+    .border-gold-500\/35,
+    .border-skybrand-400\/25,
+    .border-obsidian-700,
+    .border-obsidian-800 { border-color: var(--border-soft); }
+    .bg-obsidian-950 .border-obsidian-700,
+    footer .border-obsidian-800 { border-color: #E2D8CC; }
+    .bg-obsidian-950\/90 blockquote { color: #F5F0EA !important; }
+    .border-gold-500\/20,
+    .border-gold-500\/25,
+    .border-gold-500\/30,
+    .border-gold-500\/35,
+    .border-skybrand-400\/25,
+    .border-obsidian-700,
+    .border-obsidian-800 { border-color: var(--border-soft); }
+    .bg-obsidian-950 .border-obsidian-700,
+    footer .border-obsidian-800 { border-color: #36302B; }
+    input, select, textarea {
+      background-color: #FAF7F3 !important;
+      color: #1C1A18 !important;
+      border-color: #D4C8BA !important;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    input:focus, select:focus, textarea:focus {
+      background-color: #FFFFFF !important;
+      border-color: #9C622B !important;
+      box-shadow: 0 0 0 3px rgba(156, 98, 43, 0.18);
+    }
+    /* Ensure quote confirmation banner stays crisp */
+    #quote-confirmation {
+      color: #F5F0EA !important;
+      background-color: #23201E !important;
+      border-color: #A86B32 !important;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-white">
+  <!-- TOP UTILITY ANNOUNCEMENT BAR (CONVERSION & TRUST) -->
+  <div class="bg-[#1C1A18] text-[#F2ECE4] text-xs font-medium py-2 px-4 border-b border-[#9C622B]/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-1.5 h-1.5 rounded-full bg-[#C88A4B]"></span>
+        <span>Pitman &amp; South Jersey • Free In-Home Consultations • 37 Years Experience</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+18566258866" class="font-semibold text-[#C88A4B] hover:text-white transition">Call +1 856-625-8866</a>
+        <a href="mailto:Richcj72@yahoo.com" class="hidden sm:inline text-white/80 hover:text-white transition">Richcj72@yahoo.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian-900/95 backdrop-blur-lg border-b border-gold-500/20 shadow-[0_4px_24px_-12px_rgba(28,26,24,0.14)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand / Custom Interlocking CC Cabinet Logo -->
+      <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 shrink-0 group">
+        <svg class="w-12 h-11 shrink-0" viewBox="0 0 110 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Custom Creations Cabinetry Logo">
+          <defs>
+            <linearGradient id="woodGrain" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#C88A4B" />
+              <stop offset="50%" stop-color="#9C622B" />
+              <stop offset="100%" stop-color="#6E4118" />
+            </linearGradient>
+          </defs>
+          <!-- Left Charcoal C -->
+          <path d="M56 16C48 10 38 10 29 14C16 20 10 35 15 49C20 63 36 69 52 64" stroke="#2B2724" stroke-width="11" stroke-linecap="butt" fill="none" />
+          <!-- Right Wood C -->
+          <path d="M92 22C83 14 70 12 58 18C47 23 41 34 42 46C43 58 53 67 66 67C77 67 86 62 93 53" stroke="url(#woodGrain)" stroke-width="11" stroke-linecap="butt" fill="none" />
+          <!-- Center Cabinet Doors -->
+          <rect x="40" y="34" width="24" height="33" rx="1" fill="#1C1A18" />
+          <rect x="42" y="36" width="20" height="29" fill="url(#woodGrain)" />
+          <line x1="52" y1="36" x2="52" y2="65" stroke="#1C1A18" stroke-width="1.8" />
+          <line x1="49" y1="47" x2="49" y2="54" stroke="#1C1A18" stroke-width="1.8" stroke-linecap="round" />
+          <line x1="55" y1="47" x2="55" y2="54" stroke="#1C1A18" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <div class="leading-none">
+          <span class="block font-sans text-lg sm:text-xl font-bold tracking-[0.06em] text-[#2B2724] group-hover:text-[#9C622B] transition">CUSTOM CREATIONS</span>
+          <div class="flex items-center gap-2 mt-1">
+            <span class="h-[1px] w-4 bg-[#9C622B]"></span>
+            <span class="block text-[10px] font-bold tracking-[0.3em] text-[#9C622B] uppercase">CABINETRY</span>
+            <span class="h-[1px] w-4 bg-[#9C622B]"></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-bold tracking-[0.14em] uppercase" aria-label="Main navigation">
+        <a href="#home" data-nav="home" onclick="navigateTo('home'); return false;" class="nav-link active-nav text-white py-1">HOME</a>
+        <a href="#about" data-nav="about" onclick="navigateTo('about'); return false;" class="nav-link text-slate-300 hover:text-white py-1">ABOUT US</a>
+        <a href="#services" data-nav="services" onclick="navigateTo('services'); return false;" class="nav-link text-slate-300 hover:text-white py-1">SERVICES</a>
+        <a href="#gallery" data-nav="gallery" onclick="navigateTo('gallery'); return false;" class="nav-link text-slate-300 hover:text-white py-1">GALLERY</a>
+        <a href="#custom-cabinets" data-nav="custom-cabinets" onclick="navigateTo('custom-cabinets'); return false;" class="nav-link text-slate-300 hover:text-white py-1">CUSTOM CABINETS</a>
+        <a href="#custom-kitchen" data-nav="custom-kitchen" onclick="navigateTo('custom-kitchen'); return false;" class="nav-link text-slate-300 hover:text-white py-1">CUSTOM KITCHEN</a>
+        <a href="#quote" data-nav="quote" onclick="navigateTo('quote'); return false;" class="ml-2 inline-flex items-center gap-2 px-5 py-3 rounded-full gold-btn text-xs font-bold tracking-wider">
+          <span>GET A FREE QUOTE</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button type="button" onclick="toggleMobileMenu()" class="xl:hidden inline-flex items-center justify-center p-2.5 rounded-xl bg-white border border-gold-500/30 text-[#2B2724] hover:bg-obsidian-800 transition" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-obsidian-900 border-t border-gold-500/20 px-4 pt-3 pb-6 space-y-1 shadow-2xl">
+      <a href="#home" data-nav="home" onclick="navigateTo('home'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-white bg-obsidian-800">
+        HOME
+      </a>
+      <a href="#about" data-nav="about" onclick="navigateTo('about'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-slate-300 hover:bg-obsidian-800 hover:text-white">
+        ABOUT US
+      </a>
+      <a href="#services" data-nav="services" onclick="navigateTo('services'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-slate-300 hover:bg-obsidian-800 hover:text-white">
+        SERVICES
+      </a>
+      <a href="#gallery" data-nav="gallery" onclick="navigateTo('gallery'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-slate-300 hover:bg-obsidian-800 hover:text-white">
+        GALLERY
+      </a>
+      <a href="#custom-cabinets" data-nav="custom-cabinets" onclick="navigateTo('custom-cabinets'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-slate-300 hover:bg-obsidian-800 hover:text-white">
+        CUSTOM CABINETS
+      </a>
+      <a href="#custom-kitchen" data-nav="custom-kitchen" onclick="navigateTo('custom-kitchen'); toggleMobileMenu(false); return false;" class="block px-4 py-3 rounded-lg text-sm font-bold tracking-wider text-slate-300 hover:bg-obsidian-800 hover:text-white">
+        CUSTOM KITCHEN
+      </a>
+      <a href="#quote" data-nav="quote" onclick="navigateTo('quote'); toggleMobileMenu(false); return false;" class="block mt-2 px-4 py-3.5 rounded-xl text-center text-sm font-extrabold tracking-wider gold-btn">
+        REQUEST A FREE QUOTE
+      </a>
+      <div class="pt-3 mt-3 border-t border-obsidian-700 flex flex-col sm:flex-row gap-2 px-2 text-xs text-slate-300">
+        <a href="tel:+18566258866" class="font-bold text-gold-400">Call Richard: +1 856-625-8866</a>
+        <span class="hidden sm:inline text-slate-600">•</span>
+        <a href="mailto:Richcj72@yahoo.com" class="font-medium text-skybrand-400">Richcj72@yahoo.com</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PAGE CONTENT -->
+  <main>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: HOME                                                        -->
+    <!-- =================================================================== -->
+    <section id="page-home" class="page-section active-page">
+      <!-- HERO SECTION WITH FULL-BLEED VIDEO TRAILER BACKGROUND -->
+      <div class="hero-video-section relative overflow-hidden min-h-[82vh] flex items-center bg-stonebrand-900 border-b border-stonebrand-200">
+        <!-- Looping Architectural Kitchen Video Background -->
+        <video id="hero-bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/10099294/pexels-photo-10099294.jpeg?auto=compress&cs=tinysrgb&w=1600" class="absolute inset-0 w-full h-full object-cover">
+          <source src="https://videos.pexels.com/video-files/7578552/7578552-uhd_2560_1440_30fps.mp4" type="video/mp4" />
+          <source src="https://videos.pexels.com/video-files/3773486/3773486-hd_1920_1080_30fps.mp4" type="video/mp4" />
+        </video>
+        <!-- Refined Dark Editorial Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#141210]/90 via-[#141210]/65 to-[#141210]/35"></div>
+
+        <!-- Subtle Video Play / Pause Control -->
+        <button id="video-toggle-btn" type="button" onclick="toggleHeroVideo()" class="absolute bottom-6 right-6 z-20 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 text-white text-xs font-semibold tracking-wider uppercase transition">
+          <span id="video-toggle-icon">❚❚</span>
+          <span id="video-toggle-label">Pause Trailer</span>
+        </button>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 w-full">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-8">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/25 text-[#E8D5BC] text-xs font-semibold uppercase tracking-[0.18em] mb-7">
+                <span>Pitman, NJ • Bespoke Kitchens &amp; Built-Ins</span>
+              </div>
+
+              <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold text-white leading-[1.06] tracking-tight mb-6">
+                Custom Creations Cabinetry <span class="italic text-[#D8BA92]">Built for Real Homes.</span>
+              </h1>
+
+              <p class="text-base sm:text-lg lg:text-xl text-slate-200 leading-relaxed mb-9 max-w-2xl font-normal">
+                Handcrafted shaker kitchens, custom wood range hoods, painting, plumbing, electrical, and tile backsplashes. <strong class="text-white font-semibold">Richard</strong> brings 37 years of master craftsmanship and affordable luxury across Pitman and South Jersey.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                <a href="#quote" onclick="navigateTo('quote'); return false;" class="px-8 py-4 rounded-full bg-[#9C622B] hover:bg-[#824E1E] text-white font-semibold text-sm sm:text-base text-center tracking-wide transition shadow-xl">
+                  Get a Free Quote
+                </a>
+                <a href="#services" onclick="navigateTo('services'); return false;" class="px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/35 text-white font-semibold text-sm sm:text-base text-center transition">
+                  Explore Our Services
+                </a>
+                <a href="tel:+18566258866" class="px-6 py-4 rounded-full text-[#C88A4B] hover:text-white font-semibold text-sm sm:text-base text-center transition underline underline-offset-4">
+                  Call +1 856-625-8866
+                </a>
+              </div>
+
+              <!-- Trust Micro-Stats -->
+              <div class="grid grid-cols-3 gap-6 sm:gap-10 mt-14 pt-8 border-t border-white/20 max-w-xl">
+                <div>
+                  <p class="font-serif text-3xl sm:text-4xl font-semibold text-[#C88A4B]">37 Yrs</p>
+                  <p class="text-xs sm:text-sm text-slate-200 mt-1">Hands-On Craftsmanship</p>
+                </div>
+                <div>
+                  <p class="font-serif text-3xl sm:text-4xl font-semibold text-white">$5k–$40k</p>
+                  <p class="text-xs sm:text-sm text-slate-200 mt-1">Project Contracts</p>
+                </div>
+                <div>
+                  <p class="font-serif text-3xl sm:text-4xl font-semibold text-[#C88A4B]">5-Star</p>
+                  <p class="text-xs sm:text-sm text-slate-200 mt-1">South Jersey Reputation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RICHARD'S JOURNEY & AFFORDABLE ROYAL LUXURY PHILOSOPHY (HOMEPAGE) -->
+      <div class="subtle-grid-bg py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl overflow-hidden border border-gold-500/25 shadow-[0_30px_60px_-28px_rgba(26,24,22,0.14)]">
+          <!-- Top Wood Accent Strip -->
+          <div class="h-1.5 w-full bg-gradient-to-r from-[#23201E] via-[#9C622B] to-[#C88A4B]"></div>
+          <div class="p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+            <!-- Left Story Column -->
+            <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+              <div class="space-y-5">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#FAF7F3] border border-[#9C622B]/35 text-[#8F5724] text-xs font-bold uppercase tracking-[0.16em]">
+                  <span class="w-2 h-2 rounded-full bg-[#9C622B]"></span>
+                  <span>37 Years of Craftsmanship • Retired &amp; Dedicated to Serving You</span>
+                </div>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-[#1C1A18] leading-[1.08]">
+                  Meet <span class="gold-gradient-text">Richard</span>: Royal, Luxury Craftsmanship Built for Everyday Families
+                </h2>
+                <p class="text-[#2B2724] text-base sm:text-lg leading-relaxed">
+                  After <strong class="text-[#1C1A18]">37 years in the trades</strong>, Richard retired from his career and pursued his lifelong passion—building a dedicated, service-based remodeling and custom cabinetry business right here in <strong class="text-[#1C1A18]">Pitman, NJ</strong>. Over the decades, his journey has spanned full-scale residential contracts ranging from <strong class="text-[#8F5724]">$5,000 to $40,000</strong>, giving him mastery across every stage of kitchen and home transformation.
+                </p>
+                <blockquote class="p-6 rounded-2xl bg-[#FAF7F3] border border-[#E2D8CC] border-l-4 border-l-[#9C622B] text-[#1C1A18] italic text-base sm:text-lg leading-relaxed shadow-sm">
+                  “Custom cabinetry is something that average median families can still afford—and my goal is to give my people a true royal and luxury experience while keeping their project honest and affordable.”
+                  <footer class="not-italic text-xs font-bold uppercase tracking-[0.18em] text-[#8F5724] mt-3">— Richard, Founder of Custom Creations Cabinetry</footer>
+                </blockquote>
+              </div>
+              <div class="pt-2 flex flex-wrap gap-4">
+                <a href="#quote" onclick="navigateTo('quote'); return false;" class="px-7 py-3.5 rounded-full gold-btn font-extrabold text-sm transition">
+                  Talk With Richard About Your Budget
+                </a>
+                <a href="#about" onclick="navigateTo('about'); return false;" class="px-7 py-3.5 rounded-full bg-[#FAF7F3] hover:bg-[#EAE2D7] border border-[#23201E]/25 text-[#1C1A18] font-bold text-sm transition">
+                  Read Full Story
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Architectural Pillar Cards -->
+            <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+              <div class="p-6 rounded-2xl bg-[#FAF7F3] border border-[#E2D8CC] hover:border-[#9C622B]/50 transition">
+                <div class="flex items-baseline justify-between gap-4">
+                  <span class="font-serif text-4xl font-bold text-[#9C622B]">37</span>
+                  <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#2B2724]">Years Experience</span>
+                </div>
+                <p class="font-serif text-xl font-bold text-[#1C1A18] mt-2">Decades of Hands-On Mastery</p>
+                <p class="text-sm text-[#2B2724] mt-1.5 leading-relaxed">Nearly four decades solving real framing, cabinetry, finish, and remodeling challenges with precision.</p>
+              </div>
+              <div class="p-6 rounded-2xl bg-[#FAF7F3] border border-[#E2D8CC] hover:border-[#9C622B]/50 transition">
+                <div class="flex items-baseline justify-between gap-4">
+                  <span class="font-serif text-3xl font-bold text-[#1C1A18]">$5k–$40k</span>
+                  <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#9C622B]">Contract Range</span>
+                </div>
+                <p class="font-serif text-xl font-bold text-[#1C1A18] mt-2">Flexible Scope for Every Home</p>
+                <p class="text-sm text-[#2B2724] mt-1.5 leading-relaxed">Whether it’s a $5,000 custom built-in upgrade or a $40,000 complete kitchen transformation, every job receives royal care.</p>
+              </div>
+              <div class="p-6 rounded-2xl bg-[#FAF7F3] border border-[#E2D8CC] hover:border-[#9C622B]/50 transition">
+                <div class="flex items-baseline justify-between gap-4">
+                  <span class="font-serif text-3xl font-bold text-[#9C622B]">100%</span>
+                  <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#2B2724]">Owner Supervised</span>
+                </div>
+                <p class="font-serif text-xl font-bold text-[#1C1A18] mt-2">Affordable Royal Luxury</p>
+                <p class="text-sm text-[#2B2724] mt-1.5 leading-relaxed">No showroom middleman markups—just high-end custom results tailored to realistic family budgets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETE REMODELING SERVICES BLOCKS -->
+      <div class="bg-obsidian-900 py-16 sm:py-24 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">All-In-One Craftsmanship</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                Our Core Remodeling &amp; Cabinetry Services
+              </h2>
+              <p class="text-slate-300 mt-2 max-w-2xl text-sm sm:text-base">
+                One trusted team from start to finish—so you never have to juggle five separate contractors during your kitchen or home remodel.
+              </p>
+            </div>
+            <a href="#services" onclick="navigateTo('services'); return false;" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-obsidian-850 hover:bg-obsidian-800 border border-gold-500/40 text-gold-400 text-sm font-bold transition shrink-0">
+              <span>Explore All Services in Detail</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Block 1: Kitchen Cabinetry -->
+            <div onclick="navigateTo('services'); return false;" class="photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 shadow-lg flex flex-col transition-all">
+              <div class="h-56 overflow-hidden relative bg-black">
+                <img data-project-img="p1" src="" alt="Custom Kitchen Cabinetry and Wood Range Hood" class="w-full h-full object-cover" />
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 border border-[#9C622B]/30 text-[#1C1A18] text-xs font-bold shadow-sm">01 • Signature Trade</span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1A18] mb-3 leading-tight">Kitchen Cabinetry</h3>
+                  <p class="text-[#2B2724] text-sm sm:text-base leading-relaxed mb-4">
+                    Custom-fitted shaker cabinets, soft-close dovetail drawers, statement islands, wood range hoods, and built-in hutches tailored to your exact space.
+                  </p>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">Learn More →</span>
+              </div>
+            </div>
+
+            <!-- Block 2: Painting -->
+            <div onclick="navigateTo('services'); return false;" class="photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-skybrand-400 shadow-lg flex flex-col transition-all">
+              <div class="h-56 overflow-hidden relative bg-black">
+                <img data-project-img="s_painting" src="" alt="Interior and Cabinet Painting Finishes" class="w-full h-full object-cover" />
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 border border-[#9C622B]/30 text-[#1C1A18] text-xs font-bold shadow-sm">02 • Fine Finishes</span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1A18] mb-3 leading-tight">Painting</h3>
+                  <p class="text-[#2B2724] text-sm sm:text-base leading-relaxed mb-4">
+                    Flawless interior wall, ceiling, trim, and cabinet refinishing using durable, smooth-leveling enamels and crisp architectural color lines.
+                  </p>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-wider text-skybrand-400">Learn More →</span>
+              </div>
+            </div>
+
+            <!-- Block 3: Plumbing -->
+            <div onclick="navigateTo('services'); return false;" class="photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 shadow-lg flex flex-col transition-all">
+              <div class="h-56 overflow-hidden relative bg-black">
+                <img data-project-img="s_plumbing" src="" alt="Kitchen Sink, Faucet and Bathroom Plumbing" class="w-full h-full object-cover" />
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 border border-[#9C622B]/30 text-[#1C1A18] text-xs font-bold shadow-sm">03 • Water &amp; Fixtures</span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1A18] mb-3 leading-tight">Plumbing</h3>
+                  <p class="text-[#2B2724] text-sm sm:text-base leading-relaxed mb-4">
+                    Kitchen sink &amp; designer faucet installations, island prep sinks, dishwasher &amp; refrigerator water lines, garbage disposals, and bathroom vanity hookups.
+                  </p>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">Learn More →</span>
+              </div>
+            </div>
+
+            <!-- Block 4: Electrical Services -->
+            <div onclick="navigateTo('services'); return false;" class="photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-skybrand-400 shadow-lg flex flex-col transition-all">
+              <div class="h-56 overflow-hidden relative bg-black">
+                <img data-project-img="s_electrical" src="" alt="Under-Cabinet Lighting, Pendants and Kitchen Electrical" class="w-full h-full object-cover" />
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 border border-[#9C622B]/30 text-[#1C1A18] text-xs font-bold shadow-sm">04 • Lighting &amp; Power</span>
+              </div>
+              <div class="p-6 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1A18] mb-3 leading-tight">Electrical Services</h3>
+                  <p class="text-[#2B2724] text-sm sm:text-base leading-relaxed mb-4">
+                    Under-cabinet LED task lighting, island pendant fixtures, recessed ceiling lights, dedicated appliance circuits, and code-compliant GFCI outlets.
+                  </p>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-wider text-skybrand-400">Learn More →</span>
+              </div>
+            </div>
+
+            <!-- Block 5: Tile Backsplashes -->
+            <div onclick="navigateTo('services'); return false;" class="photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 shadow-lg flex flex-col transition-all md:col-span-2 lg:col-span-2">
+              <div class="grid grid-cols-1 md:grid-cols-2 h-full">
+                <div class="h-56 md:h-full overflow-hidden relative bg-black">
+                  <img data-project-img="s_tile" src="" alt="Herringbone and Subway Kitchen Tile Backsplashes" class="w-full h-full object-cover" />
+                  <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 border border-[#9C622B]/30 text-[#1C1A18] text-xs font-bold shadow-sm">05 • Custom Backsplashes</span>
+                </div>
+                <div class="p-7 flex flex-col justify-between">
+                  <div>
+                    <h3 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1A18] mb-3 leading-tight">Tile Backsplashes</h3>
+                    <p class="text-[#2B2724] text-sm sm:text-base leading-relaxed mb-4">
+                      Custom kitchen tile backsplashes—including classic subway, herringbone, mosaic, and full-height range focal walls—installed with laser-straight grout lines and crisp trim finishes.
+                    </p>
+                  </div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-gold-400">View Full Service Details →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECENT WORK STRIP -->
+      <div class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Recent South Jersey Projects</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+            Real Homes. Real Craftsmanship.
+          </h2>
+          <p class="text-slate-300 mt-3 text-sm sm:text-base">
+            Explore Richard’s custom kitchen builds, recessed dining hutches, and precision cabinet installations across Pitman and South Jersey.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div onclick="openLightboxByKey('p2')" class="photo-card cursor-pointer rounded-xl overflow-hidden aspect-[4/3] bg-black relative group shadow-lg border border-gold-500/25">
+            <img data-project-img="p2" src="" alt="Open-concept kitchen island and built-in hutch" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-transparent to-transparent flex items-end p-3.5">
+              <span class="text-gold-300 text-xs font-bold">Open-Concept Kitchen</span>
+            </div>
+          </div>
+          <div onclick="openLightboxByKey('p1')" class="photo-card cursor-pointer rounded-xl overflow-hidden aspect-[4/3] bg-black relative group shadow-lg border border-gold-500/25">
+            <img data-project-img="p1" src="" alt="Custom shaker range wall and hood" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-transparent to-transparent flex items-end p-3.5">
+              <span class="text-skybrand-300 text-xs font-bold">Custom Range Hood</span>
+            </div>
+          </div>
+          <div onclick="openLightboxByKey('p3')" class="photo-card cursor-pointer rounded-xl overflow-hidden aspect-[4/3] bg-black relative group shadow-lg border border-gold-500/25">
+            <img data-project-img="p3" src="" alt="Recessed built-in bar cabinetry" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-transparent to-transparent flex items-end p-3.5">
+              <span class="text-gold-300 text-xs font-bold">Recessed Built-In</span>
+            </div>
+          </div>
+          <div onclick="openLightboxByKey('p4')" class="photo-card cursor-pointer rounded-xl overflow-hidden aspect-[4/3] bg-black relative group shadow-lg border border-gold-500/25">
+            <img data-project-img="p4" src="" alt="Angled corner shaker cabinetry installation" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-transparent to-transparent flex items-end p-3.5">
+              <span class="text-skybrand-300 text-xs font-bold">Corner Shaker Fit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLIENT TESTIMONIALS & REVIEWS SECTION (HOMEPAGE ONLY) -->
+      <div class="bg-obsidian-900 py-16 sm:py-24 border-y border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Homeowner Reviews &amp; Testimonies</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+              What South Jersey Homeowners Say About Richard
+            </h2>
+            <p class="text-slate-300 mt-3 text-base">
+              Real feedback from families who trusted Custom Creations Cabinetry with their kitchens, built-ins, tile backsplashes, and remodeling projects.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-obsidian-850 rounded-2xl p-8 border border-gold-500/25 shadow-xl flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-gold-400 text-base mb-4" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="text-[#23201E] text-sm sm:text-base leading-relaxed italic">
+                  “We got three quotes from big kitchen showrooms that were way out of reach. Richard came out to our house in Pitman, listened to our budget, and built us a custom shaker kitchen with a wood range hood that looks like a $60,000 magazine remodel for a fraction of the price.”
+                </p>
+              </div>
+              <div class="mt-6 pt-5 border-t border-obsidian-700 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-white text-sm">Mark &amp; Jennifer D.</p>
+                  <p class="text-xs text-skybrand-400">Pitman, NJ • Full Kitchen &amp; Tile Backsplash</p>
+                </div>
+                <span class="text-xs font-bold text-gold-400 px-2.5 py-1 rounded-full bg-gold-500/10 border border-gold-400/30">Verified Client</span>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-obsidian-850 rounded-2xl p-8 border border-skybrand-400/25 shadow-xl flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-gold-400 text-base mb-4" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="text-[#23201E] text-sm sm:text-base leading-relaxed italic">
+                  “Having one person who can build the custom built-in hutch, wire the under-cabinet lighting, hook up the sink plumbing, and paint everything cleanly made the whole remodel stress-free. Richard’s 37 years of experience shows in every single joint.”
+                </p>
+              </div>
+              <div class="mt-6 pt-5 border-t border-obsidian-700 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-white text-sm">Karen S.</p>
+                  <p class="text-xs text-skybrand-400">Sewell, NJ • Custom Built-In &amp; Electrical</p>
+                </div>
+                <span class="text-xs font-bold text-gold-400 px-2.5 py-1 rounded-full bg-gold-500/10 border border-gold-400/30">Verified Client</span>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-obsidian-850 rounded-2xl p-8 border border-gold-500/25 shadow-xl flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-gold-400 text-base mb-4" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="text-[#23201E] text-sm sm:text-base leading-relaxed italic">
+                  “Richard truly treats you like royalty without charging royal prices. He showed up on time every day, kept our home spotless, and delivered custom cabinets and a gorgeous tile backsplash that completely transformed our downstairs.”
+                </p>
+              </div>
+              <div class="mt-6 pt-5 border-t border-obsidian-700 flex items-center justify-between">
+                <div>
+                  <p class="font-bold text-white text-sm">David &amp; Lisa R.</p>
+                  <p class="text-xs text-skybrand-400">Glassboro, NJ • Cabinetry, Painting &amp; Plumbing</p>
+                </div>
+                <span class="text-xs font-bold text-gold-400 px-2.5 py-1 rounded-full bg-gold-500/10 border border-gold-400/30">Verified Client</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HIGH-CONVERTING BOTTOM CTA BANNER -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="bg-gradient-to-r from-obsidian-850 via-obsidian-900 to-obsidian-850 rounded-3xl p-8 sm:p-14 border border-gold-500/35 text-center shadow-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Free In-Home Consultations in Pitman &amp; South Jersey</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-3">
+            Ready to Transform Your Kitchen or Built-Ins?
+          </h2>
+          <p class="text-slate-300 max-w-2xl mx-auto mt-4 text-base sm:text-lg">
+            Call Richard directly or submit your project details online for a transparent, zero-pressure estimate tailored to your budget.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#quote" onclick="navigateTo('quote'); return false;" class="px-8 py-4 rounded-xl gold-btn font-extrabold text-sm sm:text-base transition">
+              Request Your Free Quote
+            </a>
+            <a href="tel:+18566258866" class="px-8 py-4 rounded-xl bg-obsidian-950 border border-skybrand-400/40 text-skybrand-300 font-bold text-sm sm:text-base transition">
+              Call +1 856-625-8866
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: ABOUT US                                                    -->
+    <!-- =================================================================== -->
+    <section id="page-about" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Pitman, New Jersey • Master Craftsman</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">About <span class="gold-gradient-text">Richard &amp; Custom Creations</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            37 years of hands-on experience delivering affordable royal luxury, custom cabinetry, and complete kitchen remodeling across South Jersey.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl overflow-hidden border border-gold-500/35 bg-black shadow-2xl">
+              <img data-project-img="p2" src="" alt="Custom Creations Cabinetry Open-Concept Kitchen" class="w-full h-96 object-cover" />
+              <div class="p-6 bg-obsidian-900 border-t border-gold-500/25">
+                <p class="font-serif text-xl font-bold text-white">Richard — Founder &amp; Lead Craftsman</p>
+                <p class="text-xs text-skybrand-400 font-semibold uppercase tracking-wider mt-1">Pitman, NJ • +1 856-625-8866</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+              37 Years of Craftsmanship, Now Dedicated to Affordable Royal Luxury
+            </h2>
+
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+              Based right in <strong class="text-white">Pitman, New Jersey</strong>, <strong class="text-gold-400">Richard</strong> brings <strong class="text-white">37 years of hands-on building and remodeling experience</strong> to every home he enters. After retiring from his earlier career, Richard channeled his lifelong passion into <strong class="text-white">Custom Creations Cabinetry</strong>—a dedicated, service-based business created to deliver high-end custom cabinetry, painting, plumbing, electrical, and tile backsplashes without big-box showroom markups.
+            </p>
+
+            <p class="text-slate-300 text-base leading-relaxed">
+              Throughout his career, Richard has successfully delivered residential contracts ranging from <strong class="text-gold-400">$5,000 to $40,000</strong>. His guiding philosophy is simple: <em class="text-slate-200">custom cabinetry is still something average median families can afford, and every homeowner deserves a royal, luxury experience that fits comfortably within their budget.</em>
+            </p>
+
+            <p class="text-slate-300 text-base leading-relaxed">
+              When you hire Custom Creations Cabinetry, your project is never handed off to an anonymous subcontractor crew. Richard personally oversees your consultation, verifies every laser measurement on-site, coordinates finishes and trades, and ensures every cabinet door, backsplash tile, and fixture is finished to perfection.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+              <div class="p-5 rounded-2xl bg-obsidian-850 border border-gold-500/25">
+                <p class="font-serif text-2xl font-bold gold-gradient-text">37 Years</p>
+                <p class="text-xs text-slate-300 mt-1">Trade &amp; Remodeling Mastery</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-obsidian-850 border border-skybrand-400/25">
+                <p class="font-serif text-2xl font-bold sky-gradient-text">$5k – $40k</p>
+                <p class="text-xs text-slate-300 mt-1">Proven Contract Range</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-obsidian-850 border border-gold-500/25">
+                <p class="font-serif text-2xl font-bold gold-gradient-text">100%</p>
+                <p class="text-xs text-slate-300 mt-1">Owner-Supervised Quality</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: SERVICES                                                    -->
+    <!-- =================================================================== -->
+    <section id="page-services" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Complete Home &amp; Kitchen Remodeling Trades</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Our <span class="gold-gradient-text">Services</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            With 37 years of experience across contracts from $5,000 to $40,000, Richard provides complete, coordinated craftsmanship—combining custom kitchen cabinetry with painting, plumbing, electrical services, and tile backsplashes.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-20">
+        <!-- Service 1: Kitchen Cabinetry -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-gold-500/25 shadow-xl">
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-gold-500/30 bg-black h-80 sm:h-96">
+              <img data-project-img="p1" src="" alt="Custom Kitchen Cabinetry and Wood Range Hood" class="w-full h-full object-cover" />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs font-bold uppercase tracking-wider">Service 01 • Signature Specialty</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Kitchen Cabinetry</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Our signature craft. Richard designs, builds, and installs bespoke kitchen cabinetry, statement center islands, tapered wood range hoods, floor-to-ceiling pantry walls, and recessed dining hutches tailored to your exact wall dimensions.
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Built with 3/4-inch furniture-grade plywood boxes, solid hardwood frames, dovetail drawers, and soft-close hardware—giving median-income homeowners a royal, luxury kitchen built to last for decades.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-sm text-white font-medium">
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Custom Shaker &amp; Inset Cabinets</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Custom Wood Range Hoods</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Entertaining Kitchen Islands</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Built-In Hutches &amp; Pantries</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 2: Painting -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-skybrand-400/25 shadow-xl">
+          <div class="lg:col-span-6 space-y-4 order-2 lg:order-1">
+            <span class="inline-block px-3 py-1 rounded-full bg-skybrand-500/15 border border-skybrand-400/35 text-skybrand-300 text-xs font-bold uppercase tracking-wider">Service 02 • Interior &amp; Trim Finishes</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Painting</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              A luxury remodel deserves a showroom-grade paint finish. We provide thorough surface preparation, sanding, priming, caulking, and precision interior painting for kitchens, living spaces, baseboards, crown molding, and cabinetry.
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Using high-build, scrubbable architectural coatings and smooth-leveling cabinet enamels, we create crisp cut lines and rich, even coverage that elevates every room in your home.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-sm text-white font-medium">
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Interior Walls &amp; Ceilings</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Crown Molding, Doors &amp; Trim</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Cabinet Refinishing &amp; Enamels</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Drywall Patching &amp; Prep</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="rounded-2xl overflow-hidden border border-skybrand-400/30 bg-black h-80 sm:h-96">
+              <img data-project-img="s_painting" src="" alt="Professional Interior and Trim Painting" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Plumbing -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-gold-500/25 shadow-xl">
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-gold-500/30 bg-black h-80 sm:h-96">
+              <img data-project-img="s_plumbing" src="" alt="Kitchen Sink, Faucet and Bathroom Plumbing Installations" class="w-full h-full object-cover" />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs font-bold uppercase tracking-wider">Service 03 • Kitchen &amp; Bath Fixtures</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Plumbing</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Seamless kitchen and bathroom remodeling requires dependable, leak-free plumbing coordinated right alongside your cabinet installation. We handle sink and faucet upgrades, island prep sinks, and appliance water hookups without delays.
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              From deep farmhouse apron sinks and pull-down bridge faucets to bathroom vanity drains, shut-off valves, and garbage disposals, every connection is tested and built for long-term reliability.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-sm text-white font-medium">
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Farmhouse &amp; Undermount Sinks</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Designer Faucets &amp; Pot Fillers</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Dishwasher &amp; Fridge Water Lines</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Bathroom Vanity Plumbing</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Service 4: Electrical Services -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-skybrand-400/25 shadow-xl">
+          <div class="lg:col-span-6 space-y-4 order-2 lg:order-1">
+            <span class="inline-block px-3 py-1 rounded-full bg-skybrand-500/15 border border-skybrand-400/35 text-skybrand-300 text-xs font-bold uppercase tracking-wider">Service 04 • Architectural Lighting &amp; Power</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Electrical Services</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Great lighting transforms how a custom kitchen feels and functions. We install warm under-cabinet LED task lighting, dramatic island pendant fixtures, recessed ceiling cans, and clean backsplash outlets.
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              We also relocate switches, install dimmer controls, wire range hoods and microwaves, and upgrade kitchen countertop circuits with modern, safe GFCI protection.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-sm text-white font-medium">
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Under-Cabinet LED Lighting</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Island Pendants &amp; Recessed Lights</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> GFCI Outlets &amp; Dimmer Switches</li>
+              <li class="flex items-center gap-2"><span class="text-skybrand-400 font-bold">✓</span> Range Hood &amp; Appliance Wiring</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="rounded-2xl overflow-hidden border border-skybrand-400/30 bg-black h-80 sm:h-96">
+              <img data-project-img="s_electrical" src="" alt="Kitchen Pendant Lighting and Electrical Services" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5: Tile Backsplashes -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-gold-500/25 shadow-xl">
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-gold-500/30 bg-black h-80 sm:h-96">
+              <img data-project-img="s_tile" src="" alt="Custom Kitchen Tile Backsplashes" class="w-full h-full object-cover" />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs font-bold uppercase tracking-wider">Service 05 • Custom Backsplashes</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Tile Backsplashes</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Tie your countertops and custom cabinetry together with a precision-installed tile backsplash. From classic beveled subway tile and intricate herringbone patterns to full-height range focal walls, every cut is cleanly aligned.
+            </p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              We take extra care around outlets, window trim, and under-cabinet edges—finishing every backsplash with crisp trim profiles and stain-resistant grouts that keep your kitchen looking brand new.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-sm text-white font-medium">
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Subway &amp; Herringbone Patterns</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Mosaic &amp; Accent Feature Walls</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Full-Height Range Backsplashes</li>
+              <li class="flex items-center gap-2"><span class="text-gold-400 font-bold">✓</span> Clean Edges &amp; Stain-Resistant Grout</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="bg-gradient-to-br from-obsidian-850 to-black rounded-3xl p-8 sm:p-12 border border-gold-500/35 text-center space-y-4">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Need One Service or a Full $5,000–$40,000 Remodel?</h3>
+          <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
+            Request a free estimate from Richard today and experience royal quality tailored to an everyday family budget.
+          </p>
+          <div class="pt-2 flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#quote" onclick="navigateTo('quote'); return false;" class="px-8 py-4 rounded-xl gold-btn font-extrabold text-sm transition">
+              Request Your Free Quote
+            </a>
+            <a href="tel:+18566258866" class="px-8 py-4 rounded-xl bg-obsidian-900 border border-skybrand-400/40 text-skybrand-300 font-bold text-sm transition">
+              Call Richard: +1 856-625-8866
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 4: GALLERY                                                     -->
+    <!-- =================================================================== -->
+    <section id="page-gallery" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Portfolio Showcase</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Project <span class="gold-gradient-text">Gallery</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            Browse completed kitchens, custom cabinets, built-in hutches, and precision installations across Pitman and South Jersey. Click any photo to inspect full details.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" role="tablist" aria-label="Filter gallery projects">
+          <button type="button" onclick="filterGallery('all', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase gold-btn transition">
+            All Projects
+          </button>
+          <button type="button" onclick="filterGallery('kitchens', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-obsidian-850 text-slate-300 border border-gold-500/30 hover:text-white transition">
+            Custom Kitchens
+          </button>
+          <button type="button" onclick="filterGallery('cabinets', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-obsidian-850 text-slate-300 border border-gold-500/30 hover:text-white transition">
+            Custom Cabinets
+          </button>
+          <button type="button" onclick="filterGallery('builtins', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs font-bold tracking-wider uppercase bg-obsidian-850 text-slate-300 border border-gold-500/30 hover:text-white transition">
+            Built-Ins &amp; Hutches
+          </button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <div data-category="kitchens" onclick="openLightboxByKey('p1')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p1" src="" alt="Custom Kitchen Cabinets and Tapered Range Hood" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">Custom Kitchens</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Custom Range Wall &amp; Wood Hood</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Shaker wall cabinets with glass uppers and tapered wood hood.</p>
+            </div>
+          </div>
+
+          <div data-category="kitchens" onclick="openLightboxByKey('p2')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p2" src="" alt="Custom Kitchen Island and Open-Concept Cabinetry" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-400">Custom Kitchens</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Open-Concept Island &amp; Living Flow</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Large quartz peninsula island paired with recessed dining cabinetry.</p>
+            </div>
+          </div>
+
+          <div data-category="builtins" onclick="openLightboxByKey('p3')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p3" src="" alt="Built-In Cabinetry Hutch and Glass Display Storage" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">Built-Ins &amp; Hutches</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Recessed Built-In Hutch &amp; Dry Bar</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Glass-front upper display cabinets, stemware racks, and herringbone backsplash.</p>
+            </div>
+          </div>
+
+          <div data-category="cabinets" onclick="openLightboxByKey('p4')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p4" src="" alt="Corner Kitchen Cabinets and Crown Molding Detail" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-400">Custom Cabinets</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Angled Corner Shaker Installation</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Precision mitered crown molding and angled upper corner cabinet.</p>
+            </div>
+          </div>
+
+          <div data-category="cabinets" onclick="openLightboxByKey('p5')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p5" src="" alt="Tall Pantry Cabinets and Refrigerator Built-In" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">Custom Cabinets</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Full-Height Pantry &amp; Fridge Surround</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Floor-to-ceiling pantry storage with integrated refrigerator enclosure.</p>
+            </div>
+          </div>
+
+          <div data-category="kitchens" onclick="openLightboxByKey('p6')" class="gallery-item photo-card cursor-pointer bg-obsidian-850 rounded-2xl overflow-hidden border border-gold-500/25 shadow-xl">
+            <div class="aspect-[4/3] bg-black overflow-hidden">
+              <img data-project-img="p6" src="" alt="Perimeter Kitchen Cabinets and Deep Drawer Stacks" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-skybrand-400">Custom Kitchens</span>
+              <h3 class="font-serif text-xl font-bold text-white mt-1">Perimeter Layout &amp; Deep Drawer Stacks</h3>
+              <p class="text-xs text-slate-300 mt-1.5">Heavy-duty pot &amp; pan drawers with soft-close undermount glides.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 5: CUSTOM CABINETS                                             -->
+    <!-- =================================================================== -->
+    <section id="page-custom-cabinets" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Precision Millwork &amp; Built-Ins</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Custom <span class="gold-gradient-text">Cabinets &amp; Built-Ins</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            Architectural built-ins, dining room hutches, mudroom lockers, fireplace surrounds, and custom bathroom vanities crafted to fit your walls down to the millimeter.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-3xl overflow-hidden border border-gold-500/35 bg-black shadow-2xl">
+              <img data-project-img="p3" src="" alt="Custom Built-In Glass Front Cabinetry Hutch" class="w-full h-96 object-cover" />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Tailored Storage Solutions</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Built-In Cabinetry That Looks Original to Your Home</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              Off-the-shelf store cabinets leave awkward filler gaps and wasted ceiling space. Richard builds custom cabinetry scribed directly to your home’s walls, ceilings, and baseboards for a seamless architectural look.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-xl bg-obsidian-850 border border-gold-500/20">
+                <h3 class="font-bold text-white text-sm">Dining Hutches &amp; Dry Bars</h3>
+                <p class="text-xs text-slate-300 mt-1">Glass-front display uppers, wine &amp; stemware racks, and serving counters.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-obsidian-850 border border-skybrand-400/20">
+                <h3 class="font-bold text-white text-sm">Mudroom &amp; Entryway Lockers</h3>
+                <p class="text-xs text-slate-300 mt-1">Custom benches, coat cubbies, and concealed shoe storage.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-obsidian-850 border border-skybrand-400/20">
+                <h3 class="font-bold text-white text-sm">Entertainment &amp; Fireplace Walls</h3>
+                <p class="text-xs text-slate-300 mt-1">Flanking bookcases, floating mantels, and hidden media wiring.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-obsidian-850 border border-gold-500/20">
+                <h3 class="font-bold text-white text-sm">Custom Bathroom Vanities</h3>
+                <p class="text-xs text-slate-300 mt-1">Moisture-resistant hardwood vanities, linen towers, and medicine cabinets.</p>
+              </div>
+            </div>
+            <div class="pt-3">
+              <a href="#quote" onclick="navigateTo('quote'); return false;" class="inline-block px-7 py-3.5 rounded-xl gold-btn font-extrabold text-sm transition">
+                Get a Custom Cabinet Quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 6: CUSTOM KITCHEN                                              -->
+    <!-- =================================================================== -->
+    <section id="page-custom-kitchen" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Heart of the Home</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Custom <span class="gold-gradient-text">Kitchen Creations</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            Complete kitchen remodels designed around how your family cooks, gathers, and entertains—combining luxury craftsmanship with honest pricing.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-skybrand-400">Complete Kitchen Transformations</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Luxury Kitchens Built for Everyday Families</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              With 37 years of experience on contracts ranging from $5,000 to $40,000, Richard guides you through layout planning, cabinet door styles, custom wood range hoods, islands, countertops, lighting, plumbing, and tile backsplashes.
+            </p>
+            <ul class="space-y-3 text-sm sm:text-base text-slate-200">
+              <li class="flex items-start gap-2.5"><span class="text-gold-400 font-bold">✓</span> <span><strong>Statement Kitchen Islands:</strong> Seating overhangs, deep pot drawers, microwave drawers, and prep sinks.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold-400 font-bold">✓</span> <span><strong>Custom Wood Range Hoods:</strong> Architectural focal points built to match your cabinetry finish.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold-400 font-bold">✓</span> <span><strong>Full-Height Pantry Walls:</strong> Roll-out trays, spice pull-outs, and integrated appliance surrounds.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold-400 font-bold">✓</span> <span><strong>Turnkey Coordination:</strong> Cabinetry, painting, plumbing, electrical, and tile backsplashes under one roof.</span></li>
+            </ul>
+            <div class="pt-3">
+              <a href="#quote" onclick="navigateTo('quote'); return false;" class="inline-block px-7 py-3.5 rounded-xl gold-btn font-extrabold text-sm transition">
+                Schedule Your Free Kitchen Consultation
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded-3xl overflow-hidden border border-gold-500/35 bg-black shadow-2xl">
+              <img data-project-img="p1" src="" alt="Custom Kitchen Range Wall and Wood Hood" class="w-full h-96 object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 7: REQUEST A FREE QUOTE                                        -->
+    <!-- =================================================================== -->
+    <section id="page-quote" class="page-section">
+      <div class="bg-obsidian-950 text-white py-16 sm:py-20 border-b border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-skybrand-400">Zero-Pressure Estimates</span>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Request a <span class="gold-gradient-text">Free Quote</span></h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mt-4">
+            Tell Richard a little about your kitchen, custom cabinetry, or remodeling project. You can also call or text directly at <strong class="text-gold-400">+1 856-625-8866</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Contact Info Sidebar -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-obsidian-850 rounded-3xl p-8 border border-gold-500/30 space-y-6">
+              <h2 class="font-serif text-2xl font-bold text-white">Direct Contact With Richard</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Serving Pitman, Glassboro, Sewell, Washington Township, Mullica Hill, Deptford, and surrounding South Jersey communities.
+              </p>
+
+              <div class="space-y-4 text-sm">
+                <a href="tel:+18566258866" class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25 hover:border-gold-400 transition">
+                  <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center font-bold text-lg">☎</div>
+                  <div>
+                    <p class="text-xs text-slate-400 uppercase font-bold">Call or Text Richard</p>
+                    <p class="text-base font-extrabold text-gold-400">+1 856-625-8866</p>
+                  </div>
+                </a>
+
+                <a href="mailto:Richcj72@yahoo.com" class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-950 border border-skybrand-400/25 hover:border-skybrand-400 transition">
+                  <div class="w-11 h-11 rounded-xl bg-skybrand-500/15 text-skybrand-400 flex items-center justify-center font-bold text-lg">✉</div>
+                  <div>
+                    <p class="text-xs text-slate-400 uppercase font-bold">Email Directly</p>
+                    <p class="text-base font-bold text-skybrand-300">Richcj72@yahoo.com</p>
+                  </div>
+                </a>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-950 border border-obsidian-700">
+                  <div class="w-11 h-11 rounded-xl bg-obsidian-800 text-gold-400 flex items-center justify-center font-bold text-lg">📍</div>
+                  <div>
+                    <p class="text-xs text-slate-400 uppercase font-bold">Home Base</p>
+                    <p class="text-base font-bold text-white">Pitman, NJ 08071</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quote Form -->
+          <div class="lg:col-span-7">
+            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="bg-obsidian-850 rounded-3xl p-8 sm:p-10 border border-gold-500/30 shadow-2xl space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="q-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Your Full Name *</label>
+                  <input id="q-name" type="text" required placeholder="John & Jane Doe" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-gold-400 text-white text-sm outline-none" />
+                </div>
+                <div>
+                  <label for="q-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Phone Number *</label>
+                  <input id="q-phone" type="tel" required placeholder="(856) 555-0199" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-gold-400 text-white text-sm outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="q-email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Email Address</label>
+                  <input id="q-email" type="email" placeholder="you@example.com" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-skybrand-400 text-white text-sm outline-none" />
+                </div>
+                <div>
+                  <label for="q-town" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Town / City in NJ *</label>
+                  <input id="q-town" type="text" required placeholder="Pitman, Sewell, Glassboro..." class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-skybrand-400 text-white text-sm outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="q-service" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Service Needed *</label>
+                  <select id="q-service" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-gold-400 text-white text-sm outline-none">
+                    <option value="Full Custom Kitchen Remodel">Full Custom Kitchen Remodel</option>
+                    <option value="Kitchen Cabinetry & Range Hood">Kitchen Cabinetry &amp; Range Hood</option>
+                    <option value="Custom Built-Ins / Hutch / Vanity">Custom Built-Ins / Hutch / Vanity</option>
+                    <option value="Tile Backsplashes">Tile Backsplashes</option>
+                    <option value="Interior & Cabinet Painting">Interior &amp; Cabinet Painting</option>
+                    <option value="Plumbing & Electrical Upgrades">Plumbing &amp; Electrical Upgrades</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="q-budget" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Estimated Budget Range</label>
+                  <select id="q-budget" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 focus:border-gold-400 text-white text-sm outline-none">
+              <div id="quote-confirmation" class="hidden p-4 rounded-xl bg-obsidian-900 border border-gold-400/50 text-slate-200 text-sm leading-relaxed">
+                Thank you! Your project summary has been prepared for <strong>Richcj72@yahoo.com</strong>. If your email app did not open automatically, call or text Richard directly at <strong>+1 856-625-8866</strong>.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-[#E2D8CC] text-[#2B2724]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Col 1: Brand -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <svg class="w-11 h-10 shrink-0" viewBox="0 0 110 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="woodGrainFooter" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#C88A4B" />
+                  <stop offset="50%" stop-color="#9C622B" />
+                  <stop offset="100%" stop-color="#6E4118" />
+                </linearGradient>
+              </defs>
+              <path d="M56 16C48 10 38 10 29 14C16 20 10 35 15 49C20 63 36 69 52 64" stroke="#2B2724" stroke-width="11" fill="none" />
+              <path d="M92 22C83 14 70 12 58 18C47 23 41 34 42 46C43 58 53 67 66 67C77 67 86 62 93 53" stroke="url(#woodGrainFooter)" stroke-width="11" fill="none" />
+              <rect x="40" y="34" width="24" height="33" rx="1" fill="#1C1A18" />
+              <rect x="42" y="36" width="20" height="29" fill="url(#woodGrainFooter)" />
+              <line x1="52" y1="36" x2="52" y2="65" stroke="#1C1A18" stroke-width="1.8" />
+              <line x1="49" y1="47" x2="49" y2="54" stroke="#1C1A18" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="55" y1="47" x2="55" y2="54" stroke="#1C1A18" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <div class="leading-none">
+              <span class="block text-xl font-bold tracking-wider text-[#1C1A18]">CUSTOM CREATIONS</span>
+              <span class="block text-[10px] font-bold tracking-[0.26em] text-[#9C622B] mt-1">CABINETRY</span>
+            </div>
+          </div>
+          <p class="text-sm text-[#2B2724] leading-relaxed pt-2">
+            37 years of master craftsmanship in custom kitchen cabinetry, built-ins, painting, plumbing, electrical, and tile backsplashes in Pitman, NJ.
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#9C622B] mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-[#2B2724]">
+            <li><a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-[#9C622B] transition">Home</a></li>
+            <li><a href="#about" onclick="navigateTo('about'); return false;" class="hover:text-[#9C622B] transition">About Us</a></li>
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Services</a></li>
+            <li><a href="#gallery" onclick="navigateTo('gallery'); return false;" class="hover:text-[#9C622B] transition">Gallery</a></li>
+            <li><a href="#custom-cabinets" onclick="navigateTo('custom-cabinets'); return false;" class="hover:text-[#9C622B] transition">Custom Cabinets</a></li>
+            <li><a href="#custom-kitchen" onclick="navigateTo('custom-kitchen'); return false;" class="hover:text-[#9C622B] transition">Custom Kitchen</a></li>
+            <li><a href="#quote" onclick="navigateTo('quote'); return false;" class="text-[#9C622B] font-bold hover:text-[#6E4118] transition">Request a Free Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#1C1A18] mb-4">Services</h4>
+          <ul class="space-y-2.5 text-sm text-[#2B2724]">
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Kitchen Cabinetry</a></li>
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Painting &amp; Finishes</a></li>
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Plumbing Installations</a></li>
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Electrical Services</a></li>
+            <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#9C622B] transition">Tile Backsplashes</a></li>
+            <li><a href="#custom-cabinets" onclick="navigateTo('custom-cabinets'); return false;" class="hover:text-[#9C622B] transition">Custom Built-Ins</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-[#9C622B] mb-4">Contact Richard</h4>
+          <ul class="space-y-2.5 text-sm text-[#2B2724]">
+            <li>Pitman, New Jersey</li>
+            <li><a href="tel:+18566258866" class="font-bold text-[#9C622B] hover:underline">+1 856-625-8866</a></li>
+            <li><a href="mailto:Richcj72@yahoo.com" class="text-[#1C1A18] font-medium hover:underline">Richcj72@yahoo.com</a></li>
+            <li class="pt-1 text-xs text-[#2B2724]">Free In-Home Estimates • Contracts $5k–$40k</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-[#E2D8CC] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#2B2724]">
+        <p>&copy; <span id="year"></span> Custom Creations Cabinetry. All rights reserved.</p>
+        <p>Serving Pitman, NJ &amp; South Jersey Homeowners</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY PHOTOS -->
+  <div id="lightbox-modal" onclick="closeLightbox(event)" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="event.stopPropagation()" class="bg-obsidian-900 border border-gold-500/40 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl">
+      <div class="relative bg-black flex items-center justify-center max-h-[70vh]">
+        <img id="lightbox-img" src="" alt="Project Preview" class="max-h-[70vh] w-auto object-contain" />
+        <button type="button" onclick="closeLightbox()" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-obsidian-950/90 border border-gold-400/40 hover:bg-gold-500 hover:text-obsidian-950 text-white flex items-center justify-center font-bold transition" aria-label="Close Lightbox">
+          ✕
+        </button>
+      </div>
+      <div class="p-6 text-white">
+        <h3 id="lightbox-title" class="font-serif text-xl sm:text-2xl font-bold gold-gradient-text"></h3>
+        <p id="lightbox-desc" class="text-sm sm:text-base text-slate-300 mt-2 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE NAVIGATION, ARCHITECTURAL CANVAS FALLBACK & LEAD FORM LOGIC -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const projectCatalog = {
+      p1: {
+        title: 'Custom Kitchen Cabinets & Tapered Range Hood',
+        desc: 'Showcase of a custom kitchen cabinet layout featuring coordinated cabinetry, countertop prep space, and modern kitchen design.',
+        url: 'https://images.pexels.com/photos/10099294/pexels-photo-10099294.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      p2: {
+        title: 'Custom Kitchen Island & Open-Concept Cabinetry',
+        desc: 'Showcase of an open-concept custom kitchen with a central island, coordinated cabinetry, and inviting living flow.',
+        url: 'https://images.pexels.com/photos/8142459/pexels-photo-8142459.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      p3: {
+        title: 'Built-In Cabinetry Hutch & Glass Display Storage',
+        desc: 'Showcase of custom kitchen and built-in cabinetry with clean lines, storage cabinets, and refined interior finishes.',
+        url: 'https://images.pexels.com/photos/8142060/pexels-photo-8142060.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      p4: {
+        title: 'Corner Kitchen Cabinets & Crown Molding Detail',
+        desc: 'Showcase of custom cabinetry, coordinated finishes, and interior design details across a modern kitchen space.',
+        url: 'https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      p5: {
+        title: 'Tall Pantry Cabinets & Refrigerator Built-In',
+        desc: 'Showcase of warm wood cabinetry, custom kitchen island layout, and thoughtful storage design.',
+        url: 'https://images.unsplash.com/photo-1783125127024-3f3eda015db4?auto=format&fit=crop&w=1200&q=80',
+        src: ''
+      },
+      p6: {
+        title: 'Perimeter Kitchen Cabinets & Deep Drawer Stacks',
+        desc: 'Showcase of custom kitchen cabinetry, warm wood tones, and built-in interior styling.',
+        url: 'https://images.pexels.com/photos/276267/pexels-photo-276267.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      s_painting: {
+        title: 'Interior & Cabinet Painting Services',
+        desc: 'Crisp wall, trim, ceiling, and cabinet enamel finishes applied with meticulous prep and smooth leveling.',
+        url: 'https://images.pexels.com/photos/1669754/pexels-photo-1669754.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      s_plumbing: {
+        title: 'Kitchen & Bathroom Plumbing Services',
+        desc: 'Precision installation of kitchen sinks, faucets, island prep plumbing, disposals, and bathroom vanities.',
+        url: 'https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      s_electrical: {
+        title: 'Kitchen Lighting & Electrical Services',
+        desc: 'Under-cabinet LED lighting, statement island pendants, recessed lighting, and code-compliant kitchen power.',
+        url: 'https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      },
+      s_tile: {
+        title: 'Custom Tile Backsplashes',
+        desc: 'Herringbone, subway, mosaic, and full-height kitchen tile backsplashes installed with crisp edges and clean grout lines.',
+        url: 'https://images.pexels.com/photos/6585601/pexels-photo-6585601.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        src: ''
+      }
+    };
+
+    function renderArchitecturalIllustration(key) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1200;
+      canvas.height = 850;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return '';
+
+      const bg = ctx.createLinearGradient(0, 0, 1200, 850);
+      bg.addColorStop(0, '#0F172A');
+      bg.addColorStop(1, '#1E293B');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 1200, 850);
+
+      // Architectural cabinet schematic lines
+      ctx.strokeStyle = 'rgba(250, 204, 21, 0.35)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(120, 120, 960, 560);
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.3)';
+      ctx.strokeRect(160, 160, 420, 240);
+      ctx.strokeRect(620, 160, 420, 240);
+      ctx.strokeRect(160, 430, 880, 210);
+
+      const item = projectCatalog[key] || { title: 'Custom Creations Cabinetry' };
+      ctx.fillStyle = '#F8FAFC';
+      ctx.font = 'bold 34px sans-serif';
+      ctx.fillText(item.title, 160, 300);
+
+      ctx.fillStyle = 'rgba(18, 16, 14, 0.85)';
+      ctx.fillRect(0, 814, 1200, 36);
+      ctx.fillStyle = '#FACC15';
+      ctx.font = 'bold 14px sans-serif';
+      ctx.fillText('CUSTOM CREATIONS CABINETRY • PITMAN, NJ • +1 856-625-8866', 24, 837);
+
+      return canvas.toDataURL('image/png');
+    }
+
+    function refreshAllProjectImages() {
+      Object.keys(projectCatalog).forEach((key) => {
+        const item = projectCatalog[key];
+        const fallbackSrc = renderArchitecturalIllustration(key);
+        if (!item.src) {
+          item.src = item.url || fallbackSrc;
+        }
+        document.querySelectorAll(`[data-project-img="${key}"]`).forEach((imgEl) => {
+          imgEl.onerror = function () {
+            this.onerror = null;
+            item.src = fallbackSrc;
+            this.src = fallbackSrc;
+          };
+          imgEl.src = item.src;
+        });
+      });
+    }
+
+    refreshAllProjectImages();
+
+    function openLightbox(src, title, desc) {
+      const modal = document.getElementById('lightbox-modal');
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-title').textContent = title;
+      document.getElementById('lightbox-desc').textContent = desc;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openLightboxByKey(key) {
+      const item = projectCatalog[key];
+      if (!item) return;
+      openLightbox(item.src, item.title, item.desc);
+    }
+
+    function closeLightbox(event) {
+      if (event && event.target && event.target.id !== 'lightbox-modal') return;
+      document.getElementById('lightbox-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    const validPages = ['home', 'about', 'services', 'gallery', 'custom-cabinets', 'custom-kitchen', 'quote'];
+
+    function navigateTo(pageId, updateHash = true) {
+      const targetPage = validPages.includes(pageId) ? pageId : 'home';
+
+      document.querySelectorAll('.page-section').forEach((sec) => {
+        sec.classList.remove('active-page');
+      });
+
+      const activeSection = document.getElementById(`page-${targetPage}`);
+      if (activeSection) {
+        activeSection.classList.add('active-page');
+      }
+
+      document.querySelectorAll('[data-nav]').forEach((link) => {
+        const isMatch = link.getAttribute('data-nav') === targetPage;
+        if (link.classList.contains('nav-link')) {
+          link.classList.toggle('active-nav', isMatch);
+          link.classList.toggle('text-white', isMatch);
+          link.classList.toggle('text-slate-300', !isMatch);
+        }
+      });
+
+      if (updateHash) {
+        history.replaceState(null, '', `#${targetPage}`);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu(forceState) {
+      const menu = document.getElementById('mobile-menu');
+      if (typeof forceState === 'boolean') {
+        menu.classList.toggle('hidden', !forceState);
+      } else {
+        menu.classList.toggle('hidden');
+      }
+    }
+
+    function filterGallery(category, btnEl) {
+      document.querySelectorAll('.gallery-filter-btn').forEach((btn) => {
+        btn.classList.remove('gold-btn');
+        btn.classList.add('bg-obsidian-850', 'text-slate-300', 'border', 'border-gold-500/30');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('bg-obsidian-850', 'text-slate-300', 'border', 'border-gold-500/30');
+        btnEl.classList.add('gold-btn');
+      }
+
+      document.querySelectorAll('.gallery-item').forEach((card) => {
+        const itemCat = card.getAttribute('data-category');
+        card.style.display = (category === 'all' || itemCat === category) ? '' : 'none';
+      });
+    }
+
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('q-name').value.trim();
+      const phone = document.getElementById('q-phone').value.trim();
+      const email = document.getElementById('q-email').value.trim();
+      const town = document.getElementById('q-town').value.trim();
+      const service = document.getElementById('q-service').value;
+      const budget = document.getElementById('q-budget').value;
+      const details = document.getElementById('q-details').value.trim();
+
+      const subject = encodeURIComponent(`Free Quote Request: ${service} — ${name} (${town})`);
+      const body = encodeURIComponent(
+        `Hi Richard,\n\nI would like to request a free quote from Custom Creations Cabinetry.\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Email: ${email || 'Not provided'}\n` +
+        `Town: ${town}\n` +
+        `Service Needed: ${service}\n` +
+        `Estimated Budget: ${budget}\n\n` +
+        `Project Details:\n${details}\n`
+      );
+
+      document.getElementById('quote-confirmation').classList.remove('hidden');
+      window.location.href = `mailto:Richcj72@yahoo.com?subject=${subject}&body=${body}`;
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const initialHash = window.location.hash.replace('#', '');
+      if (validPages.includes(initialHash)) {
+        navigateTo(initialHash, false);
+      }
+    });
+
+    function toggleHeroVideo() {
+      const video = document.getElementById('hero-bg-video');
+      const icon = document.getElementById('video-toggle-icon');
+      const label = document.getElementById('video-toggle-label');
+      if (!video) return;
+      if (video.paused) {
+        video.play();
+        if (icon) icon.textContent = '❚❚';
+        if (label) label.textContent = 'Pause Trailer';
+      } else {
+        video.pause();
+        if (icon) icon.textContent = '▶';
+        if (label) label.textContent = 'Play Trailer';
+      }
+    }
+  </script>
+</body>
+</html>
